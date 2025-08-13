@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome - Evil Squad</title>
+<style>
+    body {
+        margin: 0;
+        background: linear-gradient(120deg, #1a1a1a, #0a0a0a);
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 50px;
+        overflow: hidden;
+        animation: fadeIn 1.5s ease-in-out;
+    }
+    h1 {
+        font-size: 3rem;
+        margin-bottom: 20px;
+        animation: slideDown 1s ease-in-out;
+    }
+    p {
+        font-size: 1.2rem;
+        animation: fadeIn 2s ease-in-out;
+    }
+    .buttons {
+        margin-top: 40px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        animation: fadeInUp 2s ease-in-out;
+    }
+    .btn {
+        padding: 15px 30px;
+        background: crimson;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: 0.3s;
+        font-size: 1rem;
+    }
+    .btn:hover {
+        background: darkred;
+        transform: scale(1.1);
+        box-shadow: 0 0 20px crimson;
+    }
+
+    /* Animations */
+    @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+    @keyframes slideDown { from {transform: translateY(-50px); opacity: 0;} to {transform: translateY(0); opacity: 1;} }
+    @keyframes fadeInUp { from {transform: translateY(50px); opacity: 0;} to {transform: translateY(0); opacity: 1;} }
+</style>
+</head>
+<body>
+    <h1>Welcome to EVIL SQUAD</h1>
+    <p>Your journey to domination begins here.</p>
+    <div class="buttons">
+        <a href="members.html" class="btn" target="_parent">Meet the Squad</a>
+        <a href="gallery.html" class="btn" target="_parent">View Gallery</a>
+        <a href="contact.html" class="btn" target="_parent">Contact Us</a>
+        <a href="#" class="btn">Join Now</a>
+    </div>
+</body>
+</html>
